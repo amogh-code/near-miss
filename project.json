@@ -1,0 +1,57 @@
+{
+  "title": "Near Miss",
+  "words": "Dodge asteroids",
+  "what": [
+    "Find an asteroid, work out if it will hit, and push it away.",
+    "You play each idea with your hands before anything is explained. By the end you know why a tap years early beats a bomb at the last minute, why the odds of a hit rise before they vanish, and why a flash in the sky means get away from the window.",
+    "Under the drawings is a real orbit simulator. Every push you try runs the solar system forward to impact day again."
+  ],
+  "pictures": [
+    { "src": "shots/push.jpg", "say": "A tiny push, years early" },
+    { "src": "shots/hit.jpg", "say": "The splash pushes too" },
+    { "src": "shots/city.jpg", "say": "Every speck is a crowd" },
+    { "src": "shots/command.jpg", "say": "Two hundred futures of one plan" },
+    { "src": "shots/swarm.jpg", "say": "43,310 real asteroids" },
+    { "src": "shots/find.jpg", "say": "Found because it moved" }
+  ],
+  "use": [
+    "Tap the dot that moves. That is how asteroids are really found.",
+    "Follow the black button from chapter to chapter, or press Play it for me and watch.",
+    "Tap Show the maths whenever you want the why. It uses the numbers from your own last try.",
+    "In Take command, pick your own city and try to save it.",
+    "The last chapter works out the published answers in front of you and shows how far off it is."
+  ],
+  "built": [
+    "A solar system that fits in 456 kilobytes. NASA's planet positions were refitted as short curves, good to about a kilometre for Earth and the Sun, so the page needs no server.",
+    "Asteroids are moved by the Sun, eight planets, the Moon and three large asteroids, with Einstein's correction. Twelve years take about a fiftieth of a second.",
+    "One run answers every push. Seven near-copies of the asteroid fly together once, and from how they spread the page knows what a push on any day would do. The full simulation then checks your try.",
+    "The odds come from fitting an orbit to simulated telescope nights. The rise and sudden drop were not scripted. They come out of the fit.",
+    "The launch chart solves 9,600 flights to the asteroid and marks the ones that push hard enough without shattering it.",
+    "People are drawn from a world map of eight billion, in squares about 11 km wide."
+  ],
+  "stack": [
+    { "name": "JavaScript modules", "why": "the whole simulator, with no build step" },
+    { "name": "Canvas", "why": "the ink drawings, maps and charts" },
+    { "name": "three.js and WebGL", "why": "the asteroid close up, the splash and the 43,310 orbits" },
+    { "name": "Python", "why": "prepared the planet positions and the population map once" }
+  ],
+  "research": [
+    { "text": "The asteroid in the story is NASA's own practice case for 2038. It is made up, and the page says so.", "source": "NASA CNEOS, 2027 Planetary Defense Conference exercise", "url": "https://cneos.jpl.nasa.gov/pd/cs/pdc27/" },
+    { "text": "DART showed the splash from a crash can push several times harder than the crash itself.", "source": "Cheng and others, Nature, 2023", "url": "https://www.nature.com/articles/s41586-023-05878-z" },
+    { "text": "Blast circles and craters use the standard impact effects equations.", "source": "Collins, Melosh and Marcus, 2005", "url": "https://doi.org/10.1111/j.1945-5100.2005.tb00157.x" },
+    { "text": "How hard you can hit a rock before it shatters sets the upper limit on the spacecraft.", "source": "Benz and Asphaug, Icarus, 1999", "url": "https://doi.org/10.1006/icar.1999.6204" },
+    { "text": "Every dot on the maps comes from an open population map.", "source": "Kontur Population, CC BY 4.0", "url": "https://data.humdata.org/dataset/kontur-population-dataset" }
+  ],
+  "limits": [
+    "How a rock breaks up in the air is the least certain part. For NASA's practice asteroid this page draws a window-breaking circle of 67 km, while NASA's middle estimate is 45 km.",
+    "It leaves out tsunamis, fires, dust and money.",
+    "In the last game a weak push keeps the impact on your city. In truth it would slide it somewhere else.",
+    "It has not been tried on a real phone yet, only at phone size.",
+    "It is a place to learn, not a warning system."
+  ],
+  "know": [
+    "An asteroid does not need to be stopped. Seven minutes late is enough.",
+    "The chance of a hit usually climbs right before it drops to zero.",
+    "If the sky ever flashes, get away from the window before the bang arrives."
+  ]
+}
